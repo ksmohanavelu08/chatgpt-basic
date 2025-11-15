@@ -1,0 +1,98 @@
+{
+  "sessions": [
+    {
+      "id": "9501af15-6a84-4220-8d17-d4098d844716",
+      "title": "New Session"
+    },
+    {
+      "id": "98b4aec0-d7ad-4d67-be5e-406172549571",
+      "title": "New Session"
+    },
+    {
+      "id": "9a0ebc64-fa18-4331-96cb-c8a0cb2d33fd",
+      "title": "New Session"
+    },
+    {
+      "id": "923a0c17-106a-4117-8483-8b725d0832ff",
+      "title": "New Session"
+    },
+    {
+      "id": "32673b8f-4907-414d-8242-229191daf527",
+      "title": "New Session"
+    }
+  ],
+  "history": {
+    "9501af15-6a84-4220-8d17-d4098d844716": [
+      {
+        "question": "ok",
+        "response": "Sample tabular dummy data.",
+        "table": [
+          {
+            "id": 1,
+            "value": "Row 1"
+          },
+          {
+            "id": 2,
+            "value": "Row 2"
+          }
+        ],
+        "like": 0,
+        "dislike": 0
+      },
+      {
+        "question": "2",
+        "response": "Sample tabular dummy data.",
+        "table": [
+          {
+            "id": 1,
+            "value": "Row 1"
+          },
+          {
+            "id": 2,
+            "value": "Row 2"
+          }
+        ],
+        "like": 0,
+        "dislike": 0
+      }
+    ],
+    "98b4aec0-d7ad-4d67-be5e-406172549571": [],
+    "9a0ebc64-fa18-4331-96cb-c8a0cb2d33fd": [
+      {
+        "question": "ok",
+        "response": "Sample tabular dummy data.",
+        "table": [
+          {
+            "id": 1,
+            "value": "Row 1"
+          },
+          {
+            "id": 2,
+            "value": "Row 2"
+          }
+        ],
+        "like": 0,
+        "dislike": 0
+      }
+    ],
+    "923a0c17-106a-4117-8483-8b725d0832ff": [
+      {
+        "question": "ok",
+        "response": "Sample tabular dummy data.",
+        "table": [
+          {
+            "id": 1,
+            "value": "Row 1"
+          },
+          {
+            "id": 2,
+            "value": "Row 2"
+          }
+        ],
+        "like": 0,
+        "dislike": 0
+      }
+    ],
+    "32673b8f-4907-414d-8242-229191daf527": []
+  }
+}
